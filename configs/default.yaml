@@ -1,0 +1,19 @@
+# Fine-tuning config. Pretrain first with scripts/pretrain.py.
+data:
+  root: data/
+  image_size: 224
+  batch_size: 32
+  num_workers: 4
+  grayscale: false
+model:
+  dim: 384
+  depth: 12
+  heads: 6
+  freeze_backbone: false
+train:
+  epochs: 50
+  lr: 0.0001
+  weight_decay: 0.05
+  label_smoothing: 0.1
+  class_weighting: true
+  patience: 12

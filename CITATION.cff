@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated paper."
+title: "iBOT-WBC: Self-supervised iBOT vision transformer for data-efficient white blood cell classification"
+authors:
+  - family-names: Rahman
+    given-names: Md Abedur
+    orcid: "https://orcid.org/0009-0009-9124-816X"
+    email: abedur@gmail.com
+repository-code: "https://github.com/abedur/ibot-wbc"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Self supervised iBOT vision transformer framework for data efficient white blood cell classification"
+  authors:
+    - family-names: Rahman
+      given-names: Md Abedur
+      orcid: "https://orcid.org/0009-0009-9124-816X"
+  journal: "Discover Artificial Intelligence"
+  year: 2026

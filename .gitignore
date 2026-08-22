@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Experiment output
+runs/
+checkpoints/
+outputs/
+logs/
+wandb/
+*.pth
+*.pt
+*.onnx
+*.ckpt
+
+# Data - never commit patient imagery
+data/
+!data/README.md
+*.dcm
+*.nii
+*.nii.gz
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
